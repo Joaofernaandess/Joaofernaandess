@@ -56,8 +56,10 @@ Em vez de focar apenas em linguagens da moda, foco na resolução de problemas. 
 
 ### 📊 Minhas Estatísticas
 
+### 📊 Minhas Estatísticas
+
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Joaofernaandess&show_icons=true&theme=tokyonight&locale=pt-br" alt="Estatísticas do GitHub de João Fernandes" />
+  <img src="stats.svg" alt="Estatísticas Reais do GitHub de João Fernandes" />
 </p>
 
 ---
