@@ -54,7 +54,6 @@ Em vez de focar apenas em linguagens da moda, foco na resolução de problemas. 
 
 ---
 
-### 📊 Minhas Estatísticas
 
 ### 📊 Minhas Estatísticas
 
